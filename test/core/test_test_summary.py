@@ -1,4 +1,4 @@
-from django.test import TestCase
+from test import TestCase
 
 from squad.core.models import Group, Build, TestSummary, KnownIssue
 from squad.core.tasks import ReceiveTestRun

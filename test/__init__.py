@@ -1,10 +1,13 @@
 import json
 import os
 
+from unittest import TestCase as UnitTestCase
 from unittest.runner import TextTestResult
 from unittest.util import strclass
 
+from django.test import TestCase as DjangoTestCase
 from django.test.runner import DiscoverRunner
+from zeal import setup as zeal_setup, teardown as zeal_teardown
 
 
 def write_results(result, filename='tmp/tests.json'):
@@ -39,3 +42,17 @@ class Runner(DiscoverRunner):
     def suite_result(self, suite, result, **kwargs):
         write_results(result)
         return super(Runner, self).suite_result(suite, result, **kwargs)
+
+
+class ZealTestMixin(UnitTestCase):
+    def setUp(self):
+        zeal_setup()
+        super().setUp()
+
+    def teardown(self):
+        zeal_teardown()
+        return super().teardown()
+
+
+class TestCase(ZealTestMixin, DjangoTestCase):
+    pass

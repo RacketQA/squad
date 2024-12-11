@@ -1,4 +1,4 @@
-from django.test import TestCase, TransactionTestCase, tag
+from django.test import TransactionTestCase, tag
 from django.db import connection
 from test.mock import patch
 import time
@@ -6,6 +6,7 @@ import threading
 
 
 from celery.exceptions import Retry
+from test import TestCase
 
 
 from squad.ci import models

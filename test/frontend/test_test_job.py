@@ -1,6 +1,6 @@
 from squad.core import models as core_models
 from squad.ci import models
-from django.test import TestCase
+from test import TestCase
 from django.test import Client
 from test.mock import patch
 

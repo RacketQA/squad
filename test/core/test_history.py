@@ -1,5 +1,5 @@
 import json
-from django.test import TestCase
+from test import TestCase
 from dateutil.relativedelta import relativedelta
 from django.utils import timezone
 

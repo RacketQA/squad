@@ -1,4 +1,4 @@
-from django.test import TestCase
+from test import TestCase
 from django.test import Client
 
 from squad.core import models

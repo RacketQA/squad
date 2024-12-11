@@ -3,8 +3,11 @@ import time
 import threading
 from unittest.mock import patch, MagicMock
 from django.db import connection
-from django.test import TestCase, TransactionTestCase, tag
+from django.test import TransactionTestCase, tag
 from django.utils import timezone
+
+
+from test import TestCase
 
 
 from squad.core.models import Group, ProjectStatus, PatchSource, DelayedReport

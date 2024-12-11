@@ -1,4 +1,5 @@
-from django.test import Client, TestCase
+from django.test import Client
+from test import TestCase
 
 
 class CrossOriginResourceSharingTest(TestCase):

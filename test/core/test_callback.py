@@ -2,7 +2,7 @@ import json
 import requests
 
 
-from django.test import TestCase
+from test import TestCase
 from django.core.exceptions import ValidationError
 from django.db.utils import IntegrityError
 from unittest.mock import patch

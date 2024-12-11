@@ -1,5 +1,5 @@
 from dateutil.relativedelta import relativedelta
-from django.test import TestCase
+from test import TestCase
 from django.utils import timezone
 
 from unittest.mock import patch

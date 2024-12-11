@@ -1,7 +1,7 @@
 import json
 
 
-from django.test import TestCase
+from test import TestCase
 
 
 from squad.core import models

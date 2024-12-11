@@ -5,7 +5,7 @@ from dateutil.relativedelta import relativedelta
 from django.contrib.auth.models import User
 from django.core import mail
 from django.utils import timezone
-from django.test import TestCase
+from test import TestCase
 from unittest.mock import patch, MagicMock, PropertyMock
 
 

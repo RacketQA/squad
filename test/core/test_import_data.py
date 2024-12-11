@@ -2,7 +2,7 @@ import os
 
 
 from django.core.management import call_command
-from django.test import TestCase
+from test import TestCase
 
 from squad.core.models import Build, Group, Project, TestRun, Metric, Test
 from squad.core.management.commands.import_data import Command

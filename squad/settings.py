@@ -83,6 +83,13 @@ if find_spec('allauth'):
     django_allauth_middleware = 'allauth.account.middleware.AccountMiddleware'
 
 
+django_zeal = None
+django_zeal_middleware = None
+if find_spec('allauth'):
+    django_zeal = 'zeal'
+    django_zeal_middleware = 'zeal.middleware.zeal_middleware'
+
+
 __apps__ = [
     'django.contrib.admin',
     'django.contrib.auth',
@@ -96,6 +103,7 @@ __apps__ = [
     'django.contrib.staticfiles',
     django_extensions,  # OPTIONAL
     django_toolbar,  # OPTIONAL
+    django_zeal,  # OPTIONAL
     'rest_framework',
     'rest_framework.authtoken',
     'rest_framework_filters',
@@ -149,6 +157,7 @@ __middlewares__ = [
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
     django_toolbar_middleware,  # OPTIONAL
     django_allauth_middleware,
+    django_zeal_middleware,
 ]
 
 MIDDLEWARE = [middleware for middleware in __middlewares__ if middleware]

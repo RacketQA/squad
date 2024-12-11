@@ -1,6 +1,6 @@
 from django.utils import timezone
 from dateutil.relativedelta import relativedelta
-from django.test import TestCase
+from test import TestCase
 from test.mock import patch, MagicMock
 import yaml
 

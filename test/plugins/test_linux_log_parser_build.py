@@ -1,7 +1,7 @@
 import os
 import re
 
-from django.test import TestCase
+from test import TestCase
 
 from squad.core.models import Group
 from squad.plugins.linux_log_parser_build import Plugin, split_regex_gcc

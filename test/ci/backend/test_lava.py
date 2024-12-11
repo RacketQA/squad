@@ -1,5 +1,5 @@
 from django.core import mail
-from django.test import TestCase
+from test import TestCase
 from io import BytesIO
 from test.mock import patch, MagicMock
 import os

@@ -1,4 +1,4 @@
-from django.test import TestCase
+from test import TestCase
 from django.conf import settings
 from django.conf import global_settings
 from glob import glob

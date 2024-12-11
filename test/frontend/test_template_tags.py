@@ -2,7 +2,7 @@ import urllib.parse
 from jinja2 import Template
 
 
-from django.test import TestCase
+from test import TestCase
 from django.test.client import RequestFactory
 from django.contrib.sites.models import Site
 from allauth.socialaccount.models import SocialApp

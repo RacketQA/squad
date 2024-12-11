@@ -1,10 +1,13 @@
 import os
-from django.test import TestCase, Client
+from django.test import Client
 from django.contrib.auth.models import User
 from django.contrib.admin.models import LogEntry, ADDITION
 from rest_framework.authtoken.models import Token
 from test.api import APIClient, RestAPIClient
 from test.mock import patch, MagicMock
+
+
+from test import TestCase
 
 
 from squad.core import models as core_models

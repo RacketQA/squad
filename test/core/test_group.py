@@ -1,5 +1,5 @@
 from django.core.exceptions import ValidationError
-from django.test import TestCase
+from test import TestCase
 from django.contrib.auth.models import AnonymousUser
 
 

@@ -1,4 +1,4 @@
-from django.test import TestCase
+from test import TestCase
 from django.utils import timezone
 
 from squad.core.models import Group, KnownIssue, SuiteMetadata

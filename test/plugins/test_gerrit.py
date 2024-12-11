@@ -1,4 +1,4 @@
-from django.test import TestCase
+from test import TestCase
 from django.core.exceptions import ValidationError
 from unittest.mock import patch
 

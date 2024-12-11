@@ -2,7 +2,7 @@ import json
 
 
 from math import sqrt
-from django.test import TestCase
+from test import TestCase
 
 
 from squad.core import models

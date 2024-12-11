@@ -1,5 +1,5 @@
 import os
-from django.test import TestCase
+from test import TestCase
 from squad.plugins.linux_log_parser import Plugin
 from squad.core.models import Group
 

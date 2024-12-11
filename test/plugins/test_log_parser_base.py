@@ -2,7 +2,7 @@ import os
 import re
 from collections import defaultdict
 
-from django.test import TestCase
+from test import TestCase
 
 from squad.core.models import Group
 from squad.plugins.lib.base_log_parser import BaseLogParser

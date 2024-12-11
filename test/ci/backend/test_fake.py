@@ -1,4 +1,4 @@
-from django.test import TestCase
+from test import TestCase
 from squad.core.models import Group, Project
 from squad.ci.models import Backend, TestJob
 from squad.ci.backend.fake import Backend as FakeBackend

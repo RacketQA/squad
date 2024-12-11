@@ -1,4 +1,4 @@
-from django.test import TestCase
+from test import TestCase
 
 from squad.core.models import Group, Project
 from squad.frontend.utils import file_type, alphanum_sort

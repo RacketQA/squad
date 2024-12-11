@@ -1,7 +1,7 @@
 import os
 import signal
 import unittest
-from django.test import TestCase
+from test import TestCase
 from squad.ci.models import Backend, TestJob
 from squad.core.models import Group, Project
 from time import sleep

@@ -1,6 +1,6 @@
 from squad.core import models
 from squad.core.tasks import ReceiveTestRun
-from django.test import TestCase
+from test import TestCase
 from django.test import Client
 import json
 

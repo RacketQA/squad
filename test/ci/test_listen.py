@@ -1,4 +1,4 @@
-from django.test import TestCase
+from test import TestCase
 from test.mock import patch, MagicMock, call
 
 

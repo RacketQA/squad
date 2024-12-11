@@ -5,6 +5,7 @@ ipython
 pickleshare
 Werkzeug
 django_extensions
+django-zeal
 pytest
 pytest-django
 pytest-cov

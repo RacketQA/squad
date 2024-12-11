@@ -1,4 +1,4 @@
-from django.test import TestCase
+from test import TestCase
 from squad.core.utils import join_name, parse_name, encrypt, decrypt, split_dict, split_list
 
 

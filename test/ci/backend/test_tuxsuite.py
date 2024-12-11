@@ -5,7 +5,7 @@ import requests_mock
 import json
 
 from urllib.parse import urljoin
-from django.test import TestCase
+from test import TestCase
 from unittest.mock import MagicMock, Mock, patch
 from cryptography.hazmat.primitives.asymmetric import ec
 from cryptography.hazmat.primitives import hashes, serialization

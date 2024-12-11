@@ -1,4 +1,4 @@
-from django.test import TestCase
+from test import TestCase
 from squad.core.plugins import get_plugin_instance, get_plugins_by_feature, apply_plugins
 from squad.core.plugins import Plugin, PluginNotFound
 

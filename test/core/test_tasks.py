@@ -5,9 +5,11 @@ import yaml
 
 
 from dateutil.relativedelta import relativedelta
-from django.test import TestCase
 from django.utils import timezone
 from unittest.mock import Mock, patch
+
+
+from test import TestCase
 
 
 from squad.core.models import Group, TestRun, Status, Build, ProjectStatus, SuiteVersion, PatchSource, KnownIssue, EmailTemplate, Callback
